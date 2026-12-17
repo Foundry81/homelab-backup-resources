@@ -26,7 +26,7 @@ The official installation script can download the latest Backrest release, insta
 
 For a standard Linux service installation:
 
-```
+```bash
 curl -fsSL https://raw.githubusercontent.com/garethgeorge/backrest/main/install.sh | bash
 ```
 
@@ -34,7 +34,7 @@ The installer normally configures Backrest to run under your current user accoun
 
 If you'd prefer to explicitly select system-service installation and avoid the experimental desktop tray option:
 
-```
+```bash
 curl -fsSL https://raw.githubusercontent.com/garethgeorge/backrest/main/install.sh | bash -s -- --no-tray
 ```
 
@@ -48,26 +48,26 @@ The installer configures Backrest to start automatically.
 
 On a system using systemd, you can inspect its status with:
 
-```
+```bash
 systemctl status backrest
 ```
 
 To start or stop the service manually:
 
-```
+```bash
 sudo systemctl start backrest
 sudo systemctl stop backrest
 ```
 
 To inspect service logs:
 
-```
+```bash
 journalctl -u backrest
 ```
 
 Follow the log output in real time:
 
-```
+```bash
 journalctl -u backrest -f
 ```
 
@@ -75,7 +75,7 @@ journalctl -u backrest -f
 
 By default, Backrest listens on:
 
-```
+```bash
 http://localhost:9898
 ```
 
@@ -87,7 +87,7 @@ If you need remote access, configure the listening address deliberately and cons
 
 The installer supports an option to enable remote access:
 
-```
+```bash
 curl -fsSL https://raw.githubusercontent.com/garethgeorge/backrest/main/install.sh | bash -s -- --allow-remote-access
 ```
 
@@ -101,14 +101,14 @@ By default, Backrest stores its configuration and application data in directorie
 
 Typical locations are:
 
-```
+```bash
 ~/.config/backrest/
 ~/.local/share/backrest/
 ```
 
 The configuration file is normally:
 
-```
+```bash
 ~/.config/backrest/config.json
 ```
 
@@ -149,7 +149,7 @@ During the initial setup, you'll configure an instance identifier and create aut
 
 You'll then be able to add a repository and begin defining backup plans.
 
-See the companion [Backrest configuration reference](../configuration/configuration.md) for additional information about the configuration elements you'll encounter.
+See the companion [Backrest configuration reference](https://github.com/Foundry81/homelab-backup-resources/blob/main/backrest/configuration/config-reference.md) for additional information about the configuration elements you'll encounter.
 
 ## Further Reading
 

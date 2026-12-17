@@ -1,4 +1,4 @@
-# Configuration Reference
+# Backrest Configuration Reference
 
 # Backrest Configuration Reference
 
@@ -68,7 +68,7 @@ The listening address can be configured using the `BACKREST_PORT` environment va
 
 For example:
 
-```
+```bash
 BACKREST_PORT=127.0.0.1:9898
 ```
 
@@ -76,7 +76,7 @@ This restricts access to the local host.
 
 Alternatively:
 
-```
+```bash
 BACKREST_PORT=0.0.0.0:9898
 ```
 
@@ -199,7 +199,7 @@ Specify the files and directories that should be included in the backup.
 
 For example:
 
-```
+```bash
 /etc
 /home
 /var/lib/docker/volumes
@@ -218,7 +218,7 @@ Exclusions prevent unwanted files and directories from being included in backups
 
 Examples might include:
 
-```
+```bash
 **/node_modules/**
 **/.cache/**
 **/tmp/**
@@ -238,7 +238,7 @@ Cron provides precise scheduling.
 
 For example:
 
-```
+```bash
 0 2 * * *
 ```
 
@@ -331,7 +331,7 @@ It contains information about your instance, repositories, backup plans, authent
 
 On Linux and macOS, the default configuration location is:
 
-```
+```bash
 ~/.config/backrest/config.json
 ```
 
@@ -339,7 +339,7 @@ If `XDG_CONFIG_HOME` is defined, Backrest uses that location instead.
 
 On Windows:
 
-```
+```bash
 %appdata%\backrest\config.json
 ```
 
@@ -399,7 +399,7 @@ External configuration can define:
 
 Enable this functionality using:
 
-```
+```bash
 BACKREST_EXTERNAL_CONFIG=/path/to/external-config.json
 ```
 
@@ -413,7 +413,7 @@ Backrest also supports secret references through environment variables and files
 
 For example:
 
-```
+```json
 {
   "repos": [
     {
