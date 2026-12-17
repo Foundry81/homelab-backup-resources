@@ -1,0 +1,33 @@
+services:
+  backrest:
+    image: ghcr.io/garethgeorge/backrest:latest
+    container_name: backrest
+    hostname: backrest
+
+    ports:
+      - "127.0.0.1:${BACKREST_WEB_PORT:-9898}:9898"
+
+    volumes:
+      # Persistent Backrest application data
+      - ./backrest/data:/data
+
+      # Backrest configuration
+      - ./backrest/config:/config
+
+      # Restic cache
+      - ./backrest/cache:/cache
+
+      # Temporary working files
+      - ./backrest/tmp:/tmp
+
+      # Host directories to protect
+      - ${BACKREST_SOURCE_PATH}:/userdata:ro
+
+    environment:
+      BACKREST_DATA: /data
+      BACKREST_CONFIG: /config/config.json
+      XDG_CACHE_HOME: /cache
+      TMPDIR: /tmp
+      TZ: ${TZ:-Etc/UTC}
+
+    restart: unless-stopped

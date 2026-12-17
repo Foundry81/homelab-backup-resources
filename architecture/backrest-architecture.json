@@ -1,0 +1,126 @@
+{
+  "version": "32.0.2",
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Page-1",
+      "cells": [
+        {
+          "id": "1",
+          "type": "layer"
+        },
+        {
+          "id": "2",
+          "type": "node",
+          "parent": "1",
+          "label": "User / Administrator",
+          "html": "<font style=\"font-size: 14px;\">User / Administrator</font>"
+        },
+        {
+          "id": "3",
+          "type": "node",
+          "parent": "1",
+          "label": "Backrest",
+          "html": "<font style=\"font-size: 14px;\">Backres</font><font style=\"font-size: 14px;\">t</font>"
+        },
+        {
+          "id": "4",
+          "type": "node",
+          "parent": "1",
+          "label": "Restic",
+          "html": "<font style=\"font-size: 14px;\">Restic</font>"
+        },
+        {
+          "id": "6",
+          "type": "node",
+          "parent": "1",
+          "label": "Restic Repository",
+          "html": "<font style=\"font-size: 14px;\">Restic Repository</font>"
+        },
+        {
+          "id": "7",
+          "type": "node",
+          "parent": "1",
+          "label": "Restored Data Destination",
+          "html": "<font style=\"font-size: 14px;\">Restored Data Destination</font>"
+        },
+        {
+          "id": "9",
+          "type": "edge",
+          "parent": "1",
+          "source": "2",
+          "target": "3",
+          "label": "Manage backup plans",
+          "html": "<font style=\"font-size: 14px;\">Manage backup plans</font>"
+        },
+        {
+          "id": "10",
+          "type": "edge",
+          "parent": "1",
+          "source": "3",
+          "target": "4",
+          "label": "Invoke Restic",
+          "html": "<font style=\"font-size: 14px;\">Invoke Restic</font>"
+        },
+        {
+          "id": "11",
+          "type": "edge",
+          "parent": "1",
+          "source": "5",
+          "target": "4",
+          "label": "Read data",
+          "html": "<font style=\"font-size: 14px;\">Read data</font>"
+        },
+        {
+          "id": "12",
+          "type": "edge",
+          "parent": "1",
+          "source": "4",
+          "target": "6",
+          "label": "Write backup",
+          "html": "<font style=\"font-size: 14px;\">Write backup</font>"
+        },
+        {
+          "id": "13",
+          "type": "edge",
+          "parent": "1",
+          "source": "4",
+          "target": "7",
+          "label": "Restore data",
+          "html": "<font style=\"font-size: 14px;\">Restore data</font>"
+        },
+        {
+          "id": "QpTodLUfBeUGRPx1XoNo-15",
+          "type": "node",
+          "parent": "1"
+        },
+        {
+          "id": "QpTodLUfBeUGRPx1XoNo-16",
+          "type": "node",
+          "parent": "1",
+          "label": "Current Homelab Backup Infrastructure\nDecember 2026",
+          "html": "<b><font style=\"font-size: 18px;\">Current Homelab Backup Infrastructure</font></b><div><font style=\"font-size: 14px;\">December 2026</font></div>"
+        },
+        {
+          "id": "QpTodLUfBeUGRPx1XoNo-17",
+          "type": "node",
+          "parent": "1"
+        },
+        {
+          "id": "QpTodLUfBeUGRPx1XoNo-18",
+          "type": "node",
+          "parent": "1",
+          "label": "Legend\nSolid arrow = Backup Data Movement\nDashed arrow = Management/Control",
+          "html": "<blockquote style=\"margin: 0px 0px 0px 40px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 0px;\"><b>Legend<br></b>Solid arrow = Backup Data Movement<br>Dashed arrow = Management/Control</blockquote>"
+        },
+        {
+          "id": "5",
+          "type": "node",
+          "parent": "1",
+          "label": "Protected Data",
+          "html": "<font style=\"font-size: 14px;\">Protected Data</font>"
+        }
+      ]
+    }
+  ]
+}
