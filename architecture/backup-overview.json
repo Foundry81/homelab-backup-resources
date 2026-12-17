@@ -1,0 +1,123 @@
+{
+  "version": "32.0.2",
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Page-1",
+      "cells": [
+        {
+          "id": "1",
+          "type": "layer"
+        },
+        {
+          "id": "D0_qtq9VlJVprUd-VZEC-12",
+          "type": "edge",
+          "parent": "1",
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "id": "D0_qtq9VlJVprUd-VZEC-13",
+          "type": "edge",
+          "parent": "1",
+          "source": "2",
+          "target": "4"
+        },
+        {
+          "id": "D0_qtq9VlJVprUd-VZEC-14",
+          "type": "edge",
+          "parent": "1",
+          "source": "2",
+          "target": "D0_qtq9VlJVprUd-VZEC-11"
+        },
+        {
+          "id": "2",
+          "type": "node",
+          "parent": "1",
+          "label": "Protected Systems\n- 3 Raspberry Pi Docker hosts\n- 3 Transient Raspberry Pi\n- Oberon (Docker host)\n- Mini PCs\n- VMs (AI agents etc.)",
+          "html": "<blockquote style=\"margin: 0px 0px 0px 40px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 0px;\"><font style=\"font-size: 14px;\"><b style=\"\">Protected Systems<br></b>- 3 Raspberry Pi Docker hosts<br>- 3 Transient Raspberry Pi<br>- Oberon (Docker host)<br>- Mini PCs<br>- VMs (AI agents etc.)</font></blockquote>"
+        },
+        {
+          "id": "3",
+          "type": "node",
+          "parent": "1",
+          "label": "Synology DS1517+ NAS\nRAID 5\nPrimary Restic Repository",
+          "html": "<blockquote style=\"margin: 0px 0px 0px 40px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 0px;\"><font style=\"font-size: 14px;\"><b style=\"\">Synology DS1517+ NAS<br></b>RAID 5<br>Primary Restic Repository</font></blockquote>"
+        },
+        {
+          "id": "4",
+          "type": "node",
+          "parent": "1",
+          "label": "Minisforum N5 Pro\nRAIDZ1\nSecondary Restic Repository",
+          "html": "<blockquote style=\"margin: 0px 0px 0px 40px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 0px;\"><font style=\"font-size: 14px;\"><b style=\"\">Minisforum N5 Pro<br></b>RAIDZ1<br>Secondary Restic Repository</font></blockquote>"
+        },
+        {
+          "id": "7",
+          "type": "edge",
+          "parent": "1",
+          "source": "4",
+          "target": "8"
+        },
+        {
+          "id": "8",
+          "type": "node",
+          "parent": "1",
+          "label": "Datto Alto 3\nTrueNAS\n(4 TB drive)\nRepository Replication",
+          "html": "<blockquote style=\"margin: 0px 0px 0px 40px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 0px;\"><font style=\"font-size: 14px;\"><b style=\"\">Datto Alto 3<br></b>TrueNAS<br>(4 TB drive)<br>Repository Replication</font></blockquote>"
+        },
+        {
+          "id": "D0_qtq9VlJVprUd-VZEC-15",
+          "type": "edge",
+          "parent": "1",
+          "source": "10",
+          "target": "3"
+        },
+        {
+          "id": "D0_qtq9VlJVprUd-VZEC-16",
+          "type": "edge",
+          "parent": "1",
+          "source": "10",
+          "target": "D0_qtq9VlJVprUd-VZEC-11"
+        },
+        {
+          "id": "10",
+          "type": "node",
+          "parent": "1",
+          "label": "Proxmox\n(Separate Backup Strategy)",
+          "html": "<blockquote style=\"margin: 0px 0px 0px 40px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 0px;\"><font style=\"font-size: 14px;\"><b style=\"\">Proxmox<br></b>(Separate Backup Strategy)</font></blockquote>"
+        },
+        {
+          "id": "11",
+          "type": "node",
+          "parent": "1",
+          "label": "Legend\nSolid arrow = Backup activity\nDashed arrow = Repository replication",
+          "html": "<blockquote style=\"margin: 0px 0px 0px 40px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 0px;\"><b>Legend<br></b>Solid arrow = Backup activity<br>Dashed arrow = Repository replication</blockquote>"
+        },
+        {
+          "id": "D0_qtq9VlJVprUd-VZEC-11",
+          "type": "node",
+          "parent": "1",
+          "label": "Cloud\nBlock Storage",
+          "html": "<blockquote style=\"margin: 0px 0px 0px 40px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 0px;\"><span><font style=\"font-size: 14px;\">Cloud</font></span><div><span><font style=\"font-size: 14px;\">Block&nbsp;<span style=\"background-color: transparent;\">Storage</span></font></span></div></blockquote>"
+        },
+        {
+          "id": "D0_qtq9VlJVprUd-VZEC-17",
+          "type": "node",
+          "parent": "1"
+        },
+        {
+          "id": "D0_qtq9VlJVprUd-VZEC-18",
+          "type": "node",
+          "parent": "1"
+        },
+        {
+          "id": "D0_qtq9VlJVprUd-VZEC-22",
+          "type": "node",
+          "parent": "1",
+          "label": "Current Homelab Backup Infrastructure\nDecember 2026",
+          "html": "<b><font style=\"font-size: 18px;\">Current Homelab Backup Infrastructure</font></b><div><font style=\"font-size: 14px;\">December 2026</font></div>"
+        }
+      ]
+    }
+  ]
+}
